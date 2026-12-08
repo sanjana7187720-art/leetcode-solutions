@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "updatedAt": 1796754586801,
+  "devices": {
+    "ae3297ee-ef30-4f3a-8220-5340e59d26d0": {
+      "lastSeen": 1796754586236
+    }
+  },
+  "problems": {},
+  "achievements": {},
+  "sheets": {},
+  "days": [],
+  "bests": {
+    "longestStreak": 0,
+    "pushes": 0
+  },
+  "identity": {
+    "installId": "22a755a6-e4ed-407a-8176-02cf0eb93f61",
+    "at": 1796754404568,
+    "name": "sanjana",
+    "nameAt": 1796754537192
+  }
+}
