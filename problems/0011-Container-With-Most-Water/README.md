@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Two Pointers, Greedy — best runtime 4 ms (Beats 96%), best memory 76.8 MB (Beats 54%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Two Pointers, Greedy — best runtime 4 ms (Beats 96%), best memory 75.6 MB (Beats 99%)" src="panel-dark.svg">
 </picture>
 
 </div>
@@ -24,9 +24,9 @@
 
 | | |
 |:--|:--|
-| **Attempts** | 2 before accepted |
+| **Attempts** | 3 before accepted |
 | **Time to solve** | 3 min |
-| **Verdicts** | ✅ Accepted → ✅ Accepted |
+| **Verdicts** | ✅ Accepted → ✅ Accepted → ✅ Accepted |
 
 ---
 
