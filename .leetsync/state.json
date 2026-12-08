@@ -1,18 +1,44 @@
 {
   "v": 1,
-  "updatedAt": 1796754586801,
+  "updatedAt": 1796754670623,
   "devices": {
     "ae3297ee-ef30-4f3a-8220-5340e59d26d0": {
-      "lastSeen": 1796754586236
+      "lastSeen": 1796754670006
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "11": {
+      "attempts": 1,
+      "bestMemory": "76.4 MB (Beats 95%)",
+      "bestRuntime": "4 ms (Beats 96%)",
+      "date": "2026-12-08",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-08",
+      "folderName": "0011-Container-With-Most-Water",
+      "language": "Java",
+      "number": 11,
+      "slug": "container-with-most-water",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "title": "Container With Most Water",
+      "at": 1796754670006
+    }
+  },
+  "achievements": {
+    "first_blood": 1796754602357,
+    "night_owl": 1796754602357
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-08"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "22a755a6-e4ed-407a-8176-02cf0eb93f61",
